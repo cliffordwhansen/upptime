@@ -60,11 +60,11 @@
     "url": "https://plex.nighthawk.co.za",
     "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/plex.svg",
     "slug": "plex-i-pv4",
-    "status": "up",
+    "status": "down",
     "uptime": "99.07%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.01%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "98.00%",
     "uptimeYear": "99.07%",
     "time": 870,
     "timeDay": 803,
@@ -84,7 +84,8 @@
       "2026-08-23": 22,
       "2026-10-14": 269,
       "2026-10-31": 378,
-      "2026-11-05": 494
+      "2026-11-05": 494,
+      "2026-11-30": 5
     }
   },
   {
@@ -92,9 +93,9 @@
     "url": "https://plex.nighthawk.co.za",
     "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/plex.svg",
     "slug": "plex-i-pv6",
-    "status": "up",
+    "status": "down",
     "uptime": "99.09%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.01%",
     "uptimeYear": "99.09%",
@@ -115,7 +116,8 @@
       "2026-08-23": 22,
       "2026-10-14": 264,
       "2026-10-31": 378,
-      "2026-11-05": 494
+      "2026-11-05": 494,
+      "2026-11-30": 0
     }
   },
   {
