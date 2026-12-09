@@ -5,13 +5,13 @@
     "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/seerr.svg",
     "slug": "requests-i-pv4",
     "status": "down",
-    "uptime": "99.59%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.59%",
+    "uptime": "99.50%",
+    "uptimeDay": "90.27%",
+    "uptimeWeek": "98.61%",
+    "uptimeMonth": "99.68%",
+    "uptimeYear": "99.50%",
     "time": 1513,
-    "timeDay": 2474,
+    "timeDay": 3337,
     "timeWeek": 1810,
     "timeMonth": 1645,
     "timeYear": 1513,
@@ -25,7 +25,7 @@
       "2026-08-17": 50,
       "2026-08-19": 23,
       "2026-10-31": 378,
-      "2026-12-09": 1
+      "2026-12-09": 140
     }
   },
   {
@@ -34,13 +34,13 @@
     "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/seerr.svg",
     "slug": "requests-i-pv6",
     "status": "down",
-    "uptime": "99.61%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.61%",
+    "uptime": "99.52%",
+    "uptimeDay": "90.30%",
+    "uptimeWeek": "98.61%",
+    "uptimeMonth": "99.68%",
+    "uptimeYear": "99.52%",
     "time": 522,
-    "timeDay": 1836,
+    "timeDay": 3323,
     "timeWeek": 752,
     "timeMonth": 571,
     "timeYear": 522,
@@ -54,7 +54,7 @@
       "2026-08-19": 23,
       "2026-08-18": 49,
       "2026-10-31": 378,
-      "2026-12-09": 1
+      "2026-12-09": 140
     }
   },
   {
@@ -63,13 +63,13 @@
     "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/plex.svg",
     "slug": "plex-i-pv4",
     "status": "down",
-    "uptime": "98.63%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "98.01%",
-    "uptimeYear": "98.63%",
+    "uptime": "98.55%",
+    "uptimeDay": "90.32%",
+    "uptimeWeek": "98.62%",
+    "uptimeMonth": "97.70%",
+    "uptimeYear": "98.55%",
     "time": 896,
-    "timeDay": 2464,
+    "timeDay": 3907,
     "timeWeek": 1302,
     "timeMonth": 1023,
     "timeYear": 896,
@@ -89,7 +89,7 @@
       "2026-11-05": 494,
       "2026-12-01": 276,
       "2026-11-30": 594,
-      "2026-12-09": 1
+      "2026-12-09": 139
     }
   },
   {
@@ -98,13 +98,13 @@
     "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/plex.svg",
     "slug": "plex-i-pv6",
     "status": "down",
-    "uptime": "98.65%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.03%",
-    "uptimeYear": "98.65%",
+    "uptime": "98.57%",
+    "uptimeDay": "90.36%",
+    "uptimeWeek": "98.62%",
+    "uptimeMonth": "97.71%",
+    "uptimeYear": "98.57%",
     "time": 782,
-    "timeDay": 2342,
+    "timeDay": 3914,
     "timeWeek": 1192,
     "timeMonth": 906,
     "timeYear": 782,
@@ -123,7 +123,7 @@
       "2026-11-05": 494,
       "2026-12-01": 276,
       "2026-11-30": 589,
-      "2026-12-09": 0
+      "2026-12-09": 139
     }
   },
   {
@@ -138,7 +138,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 727,
-    "timeDay": 752,
+    "timeDay": 655,
     "timeWeek": 673,
     "timeMonth": 730,
     "timeYear": 727,
@@ -156,7 +156,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 155,
-    "timeDay": 110,
+    "timeDay": 104,
     "timeWeek": 124,
     "timeMonth": 131,
     "timeYear": 155,
