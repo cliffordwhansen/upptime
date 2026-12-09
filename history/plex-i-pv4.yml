@@ -1,7 +1,7 @@
 url: https://plex.nighthawk.co.za
-status: up
-code: 401
-responseTime: 1021
-lastUpdated: 2026-12-08T08:03:09.215Z
+status: down
+code: 502
+responseTime: 3907
+lastUpdated: 2026-12-09T07:32:51.690Z
 startTime: 2026-08-12T15:23:38.952Z
 generator: Upptime <https://github.com/upptime/upptime>
