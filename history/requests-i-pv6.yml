@@ -1,7 +1,7 @@
 url: https://requests.nighthawk.co.za/login
-status: down
-code: 502
-responseTime: 3323
-lastUpdated: 2026-12-09T07:32:26.217Z
+status: up
+code: 200
+responseTime: 1613
+lastUpdated: 2026-12-10T03:28:37.635Z
 startTime: 2026-08-12T15:23:38.038Z
 generator: Upptime <https://github.com/upptime/upptime>
